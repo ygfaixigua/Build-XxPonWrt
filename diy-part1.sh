@@ -374,7 +374,7 @@ echo "🎉 diy-part1.sh 执行完毕"
 # 幂等：若补丁已在源码里（上游已合并），自动跳过，不会报错。
 # =============================================================================
 
-ADD_MT76_WED="${ADD_MT76_WED:-true}"
+ADD_MT76_WED="${ADD_MT76_WED:-false}"
 
 if [ "${ADD_MT76_WED}" = "true" ]; then
   WED_PATCH="${GITHUB_WORKSPACE}/patches/wifi-wed.diff"
